@@ -157,7 +157,7 @@ const EXPECTED_EXPORT_SUBPATHS = new Map([
 const EXPECTED_PACKAGE_VERSIONS = new Map([
   ['@global-torque/admin-toolkit', '0.2.0-beta.3'],
   ['@global-torque/client-error-handling', '0.1.0-beta.4'],
-  ['@global-torque/content-toolkit', '0.2.0-beta.8'],
+  ['@global-torque/content-toolkit', '0.2.0'],
   ['@global-torque/design-tokens', '0.1.0-beta.3'],
   ['@global-torque/markdown-it-wikilinks', '0.2.0-beta.4'],
   ['@global-torque/vitepress-toolkit', '0.2.0'],
@@ -215,11 +215,7 @@ const EXPECTED_RELEASE_DEPENDENCIES = new Map([
   ['@global-torque/markdown-it-wikilinks', ['markdown-it@14.3.0']],
   [
     '@global-torque/vitepress-toolkit',
-    [
-      '@global-torque/content-toolkit@0.2.0-beta.8',
-      'vitepress@1.6.4',
-      'vue@3.5.39',
-    ],
+    ['@global-torque/content-toolkit@0.2.0', 'vitepress@1.6.4', 'vue@3.5.47'],
   ],
 ]);
 
@@ -705,7 +701,7 @@ function validateManifest(root, options) {
       .replaceAll('\r\n', '\n');
     const expectedWorkspace =
       manifest.name === '@global-torque/vitepress-toolkit'
-        ? /^packages:\n {2}- \.\noverrides:\n {2}'js-yaml@\^4': 4\.3\.2\n {2}'vitepress@1\.6\.4>vite': 6\.4\.3\n {2}'fast-uri@\^3': 3\.1\.6\n {2}'brace-expansion@\^1': 1\.1\.18\n {2}'brace-expansion@\^5': 5\.0\.9\n {2}'js-yaml@\^3': 3\.15\.2\n {2}'postcss@\^8': 8\.5\.23\n {2}'nanoid@\^3': 3\.3\.18\n$/
+        ? /^packages:\n {2}- \.\noverrides:\n {2}'js-yaml@\^4': 4\.3\.2\n {2}'vitepress@1\.6\.4>vite': 6\.4\.6\n {2}'fast-uri@\^3': 3\.1\.9\n {2}'brace-expansion@\^1': 1\.1\.21\n {2}'brace-expansion@\^5': 5\.0\.12\n {2}'js-yaml@\^3': 3\.15\.2\n {2}'postcss@\^8': 8\.5\.23\n {2}'nanoid@\^3': 3\.3\.18\n$/
         : WORKSPACE_OVERRIDE_PACKAGES.has(manifest.name)
           ? /^packages:\n {2}- \.\noverrides:\n {2}(?:'js-yaml@4\.1\.1'|"js-yaml@4\.1\.1"|js-yaml@4\.1\.1): 4\.3\.0\n?$/
           : /^packages:\n {2}- \.\n?$/;

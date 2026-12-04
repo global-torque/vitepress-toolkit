@@ -16,11 +16,7 @@ const EXPECTED_INSTALL_DEPENDENCIES = new Map([
   ['@global-torque/markdown-it-wikilinks', ['markdown-it@14.3.0']],
   [
     '@global-torque/vitepress-toolkit',
-    [
-      '@global-torque/content-toolkit@0.2.0-beta.8',
-      'vitepress@1.6.4',
-      'vue@3.5.39',
-    ],
+    ['@global-torque/content-toolkit@0.2.0', 'vitepress@1.6.4', 'vue@3.5.47'],
   ],
 ]);
 const RELEASE_ASSET =

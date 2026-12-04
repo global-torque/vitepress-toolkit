@@ -25,19 +25,19 @@ pnpm add @global-torque/vitepress-toolkit@0.2.0 @global-torque/content-toolkit@0
 VitePress 1.6.4 declares Vite 5, whose latest compatible release has open
 high/moderate development-server advisories. Until VitePress publishes a
 supported patched dependency path, consuming roots must pin its internal Vite
-to the independently tested 6.4.3 mitigation:
+to the independently tested 6.4.6 mitigation:
 
 ```yaml
 # pnpm-workspace.yaml
 overrides:
-  'vitepress@1.6.4>vite': 6.4.3
+  'vitepress@1.6.4>vite': 6.4.6
 ```
 
 ```json
 {
   "overrides": {
     "vitepress@1.6.4": {
-      "vite": "6.4.3"
+      "vite": "6.4.6"
     }
   }
 }
