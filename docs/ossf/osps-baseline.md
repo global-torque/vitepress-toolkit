@@ -19,8 +19,9 @@ Implemented controls:
   candidate workflow.
 
 The source workspace temporarily overrides VitePress 1.6.4's internal Vite to
-6.4.3. Exact Node 22/24 toolkit and minimal-site builds pass with that graph and
-the complete development audit is clean. Because root overrides do not
+6.4.6. Exact Node 22/24 toolkit and minimal-site builds pass with that graph.
+Existing transitive dependency advisories remain in the development graph.
+Because root overrides do not
 propagate through published packages and Vite 6 is outside VitePress 1.6.4's
 declared range, consumers must repeat the override and verify their own site
 build before promotion.
