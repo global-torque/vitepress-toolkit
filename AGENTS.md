@@ -1,0 +1,13 @@
+# Repository guide
+
+## Ownership
+
+This package owns reusable VitePress content, metadata, SEO, sitemap, and build helpers. Site-specific content, product policy, and deployment belong to consuming sites.
+
+## Source map and contracts
+
+`src/content.ts` is the package entry point. `src/`, `docs/`, and `scripts/` contain implementation, public documentation, and package validation. Keep APIs site-agnostic and preserve VitePress route and build behavior.
+
+## Verification
+
+The assigned check role is `ts_vue_check`. Use `pnpm@10.33.0` from the package metadata. Existing checks include `pnpm run format:check`, `pnpm run lint`, `pnpm run typecheck`, `pnpm run test:run`, `pnpm run build`, `pnpm run api:check`, `pnpm run package:lint`, and `pnpm run content:check`. Do not run `format:write` or install dependencies.
