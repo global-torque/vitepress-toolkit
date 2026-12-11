@@ -6,7 +6,7 @@ This package owns reusable VitePress content, metadata, SEO, sitemap, and build 
 
 ## Source map and contracts
 
-`src/content.ts` is the package entry point. `src/`, `docs/`, and `scripts/` contain implementation, public documentation, and package validation. Keep APIs site-agnostic and preserve VitePress route and build behavior.
+`src/index.ts` is the package-root entry and maps to `dist/index.js`; `src/content.ts` is the feature module exposed through the `./content` subpath. `src/`, `docs/`, and `scripts/` contain implementation, public documentation, and package validation. Keep APIs site-agnostic and preserve VitePress route and build behavior.
 
 ## Verification
 
