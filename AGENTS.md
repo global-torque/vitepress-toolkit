@@ -4,6 +4,10 @@
 
 This package owns reusable VitePress content, metadata, SEO, sitemap, and build helpers. Site-specific content, product policy, and deployment belong to consuming sites.
 
+## Applicable skills
+
+Before planning, implementation, testing, or review of relevant work, load and apply `open-source-quality-steward` in your own session for reusable package or public API work.
+
 ## Source map and contracts
 
 `src/index.ts` is the package-root entry and maps to `dist/index.js`; `src/content.ts` is the feature module exposed through the `./content` subpath. `src/`, `docs/`, and `scripts/` contain implementation, public documentation, and package validation. Keep APIs site-agnostic and preserve VitePress route and build behavior.
